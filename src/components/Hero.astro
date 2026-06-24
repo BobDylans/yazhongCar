@@ -1,0 +1,69 @@
+---
+// Yazhong — Hero Section (Cinematic)
+---
+
+<section class="relative min-h-screen flex items-center overflow-hidden">
+  <!-- Car Image Background -->
+  <div class="absolute inset-0">
+    <img
+      src="https://images.pexels.com/photos/18352305/pexels-photo-18352305.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2"
+      alt="Premium leather car interior"
+      class="w-full h-full object-cover"
+      style="filter: brightness(0.35) saturate(0.8); object-position: center 35%;"
+    />
+    <!-- Gradient overlays -->
+    <div class="absolute inset-0 bg-gradient-to-r from-[#0a0a0a]/90 via-[#0a0a0a]/60 to-transparent"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-[#0a0a0a]/30"></div>
+    <div class="absolute inset-0 bg-noise mix-blend-overlay opacity-60"></div>
+  </div>
+
+  <!-- Subtle gold vignette -->
+  <div class="absolute top-0 right-0 w-[600px] h-[600px] rounded-full bg-[#c8a45c]/8 blur-[140px] pointer-events-none"></div>
+
+  <div class="container-narrow relative z-20 pt-32 pb-24">
+    <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-center min-h-[70vh]">
+      
+      <!-- Left: Editorial Copy -->
+      <div class="space-y-8 text-center md:text-left">
+        <div class="animate-fade-in-up delay-1">
+          <span class="inline-block text-xs tracking-[4px] uppercase text-[#c8a45c] font-semibold border border-[#c8a45c]/30 rounded-full px-4 py-1.5 backdrop-blur-sm bg-[#c8a45c]/5">
+            Premium Custom Fit
+          </span>
+        </div>
+
+        <h1 class="animate-fade-in-up delay-2">
+          <span class="block font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.0] tracking-tight text-white">
+            Seat Covers
+          </span>
+          <span class="block font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.0] tracking-tight mt-3 text-[#c8a45c]">
+            Made for Yours
+          </span>
+        </h1>
+
+        <div class="accent-line animate-fade-in-up delay-3 md:mx-0 mx-auto"></div>
+
+        <p class="animate-fade-in-up delay-3 text-lg md:text-xl text-[#bbb] leading-relaxed max-w-md mx-auto md:mx-0">
+          Precision-molded Nappa leather, tailored to your exact vehicle.<br class="hidden md:block" />
+          No sag. No gaps. Just craftsmanship.
+        </p>
+
+        <!-- CTA -->
+        <div class="animate-fade-in-up delay-4 flex flex-col sm:flex-row gap-4 pt-2 justify-center md:justify-start">
+          <a href="https://wa.me/8612345678901?text=Hi%20Yazhong%2C%20I%27d%20like%20a%20custom%20quote%20for%20my%20car" target="_blank" rel="noopener noreferrer" class="btn bg-[#c8a45c] hover:bg-[#dbb96e] text-black px-8 py-4 rounded-xl text-base font-semibold inline-flex items-center justify-center gap-2 transition-all duration-300 hover:shadow-xl hover:shadow-[#c8a45c]/30 hover:-translate-y-1 h-12">
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
+            <span class="h-5 inline-flex items-center">Get Your Custom Quote</span>
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <!-- Trust badges moved to dedicated section below hero -->
+      </div>
+
+      <!-- Right: Empty / spaced for desktop balance -->
+      <div class="hidden md:block"></div>
+
+    </div>
+  </div>
+
+
+</section>

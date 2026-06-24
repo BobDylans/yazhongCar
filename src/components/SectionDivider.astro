@@ -1,0 +1,25 @@
+---
+// Yazhong — Cinematic Section Divider with car image
+---
+
+<div class="relative h-[40vh] md:h-[50vh] overflow-hidden">
+  <img
+    src="https://images.pexels.com/photos/6614117/pexels-photo-6614117.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2"
+    alt=""
+    class="w-full h-full object-cover"
+    style="filter: brightness(0.3) saturate(0.7); object-position: center 45%;"
+  />
+  <div class="absolute inset-0 bg-gradient-to-r from-[#0a0a0a] via-transparent to-[#0a0a0a]"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-[#0a0a0a]/80 via-transparent to-[#0a0a0a]/80"></div>
+  <div class="absolute inset-0 bg-noise mix-blend-overlay opacity-30"></div>
+  
+  <!-- Quote overlay -->
+  <div class="absolute inset-0 flex items-center justify-center">
+    <div class="text-center max-w-xl px-6">
+      <span class="block text-[10px] tracking-[5px] uppercase text-[#c8a45c]/60 mb-4 font-semibold">Every Detail Matters</span>
+      <p class="font-display text-xl md:text-2xl lg:text-3xl text-white/70 italic leading-relaxed">
+        "The difference between ordinary and extraordinary<br class="hidden md:block" /> is that little extra."
+      </p>
+    </div>
+  </div>
+</div>
